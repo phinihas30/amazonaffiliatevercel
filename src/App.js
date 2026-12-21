@@ -9,7 +9,9 @@ import AboutUs from './AboutUs';
 import PrivacyPolicy from './PrivacyPolicy';
 
 // API Base URL from environment variables
-const API_BASE_URL = process.env.REACT_APP_API_URL || 'https://amazonaffiliate-production.up.railway.app';
+const API_BASE_URL = process.env.REACT_APP_PRODUCTION_API_URL
+  || process.env.REACT_APP_API_URL
+  || 'https://amazonaffiliate-production.up.railway.app';
 
 // HomePage Component
 const HomePage = () => {

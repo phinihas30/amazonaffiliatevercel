@@ -21,6 +21,11 @@ body {
   /* Removed object-fit: cover and height to allow inline style to control image display */
 }
 
+/* AdSense leaves an inline height on slots that receive no ad. */
+.adsense-container > ins.adsbygoogle[data-ad-status="unfilled"] {
+  display: none !important;
+}
+
 /* AdSense Header Ad Mobile Responsiveness */
 .adsense-header .header-ad {
   height: 90px;

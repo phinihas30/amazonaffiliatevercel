@@ -162,7 +162,7 @@ const HomePage = () => {
                       }}
                       onClick={() => window.open(
                         `https://wa.me/?text=${encodeURIComponent(
-                          `Check out this product: ${product.name} - ${product.affiliate_full_link}\nFind more deals at: https://www.pickmetrend.com`
+                          `Check out this product: ${product.name} - ${product.affiliate_full_link}\nFind more deals at: https://pickmetrend.in`
                         )}`,
                         '_blank'
                       )}
